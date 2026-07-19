@@ -1,0 +1,7 @@
+{
+  "name": "html-semantic",
+  "scripts": {
+    "build": "echo ok",
+    "test:html": "node --test test.js"
+  }
+}
