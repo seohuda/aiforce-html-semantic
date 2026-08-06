@@ -2,6 +2,7 @@
   "name": "html-semantic",
   "scripts": {
     "build": "echo ok",
-    "test:html": "node --test test.js"
+    "test:html": "node --test test.js",
+    "start": "node index.js"
   }
 }
